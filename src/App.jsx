@@ -7,18 +7,39 @@ import "@fontsource/roboto/300.css";
 import "@fontsource/roboto/400.css";
 import "@fontsource/roboto/500.css";
 import "@fontsource/roboto/700.css";
-import { Button, Slider } from "@mui/material";
+import {
+  Box,
+  Button,
+  colors,
+  createTheme,
+  Slider,
+  ThemeProvider,
+} from "@mui/material";
 import SliderFacultyDemo from "./components_demo/SliderFacultyDemo";
 import SliderFacultyWithLayout from "./layout_demo/SliderFacultyWithLayout";
 
 function App() {
+  const theme = createTheme({
+    palette: {
+      primary: colors.orange,
+    },
+  });
+
   return (
     <>
-      {/* SLider demo */}
-      {/* <SliderFacultyDemo /> */}
+      <ThemeProvider theme={theme}>
+        {/* SLider demo */}
+        {/* <SliderFacultyDemo /> */}
 
-      {/* Slider demo with layout */}
-      <SliderFacultyWithLayout />
+        {/* Slider demo with layout */}
+        {/* <SliderFacultyWithLayout /> */}
+
+        <Box sx={{ color: "primary.dark" }}>Hello world</Box>
+        <Box sx={{ color: "primary.dark" }}>Hello world</Box>
+        <Box sx={{ color: "primary.dark" }}>Hello world</Box>
+        <Box sx={{ color: "primary.dark" }}>Hello world</Box>
+        <Box sx={{ color: "primary.dark" }}>Hello world</Box>
+      </ThemeProvider>
     </>
   );
 }
